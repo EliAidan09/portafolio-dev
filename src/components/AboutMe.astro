@@ -1,0 +1,39 @@
+---
+const personalImageAlt = "Elí Aidan";
+---
+
+<article
+  class="flex flex-col items-center justify-center gap-8 text-gray-700 dark:text-gray-300 md:flex-row"
+>
+  <div
+    class="[&>p]:mb-4 [&>p>strong]:text-yellow-500 dark:[&>p>strong]:text-yellow-100 [&>p>strong]:font-normal [&>p>strong]:font-mono text-pretty order-2 md:order-1"
+  >
+    <p>
+      Me llamo Elí Aidan, comencé en el tema de la programación cuando tuve
+      accesso a un Lego Mindstorms tenia 16 años. Actualmente estoy <strong
+        >formandome una carrera profesional y en la busqueda de nuevas
+        oportunidades para tener mejor experiencia</strong
+      >.
+    </p>
+
+    <p>
+      Mi experiencias mas reciente fue <strong
+        >colaborar con Inn Col Systems para el desarrollo de un Punto de Venta
+        llamado Kornu</strong
+      >. Fue donde adquiri experiencia en el desarrollo de aplicaciones web,
+      trabajando con tecnologías como React, JavaScript y Material UI. Además,
+      tuve la oportunidad de colaborar con un equipo de profesionales
+      talentosos, lo que me permitió aprender y crecer como desarrollador.
+    </p>
+
+  </div>
+
+  <img
+    width="200"
+    height="200"
+    src="/me.png"
+    alt={personalImageAlt}
+    class="order-1 object-cover w-64 h-full p-1 md:order-2 rotate-3 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20"
+    style="object-position: 50% 50%"
+  />
+</article>

@@ -1,0 +1,23 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+const EXPERIENCE = [
+  {
+    date: "Enero 2025 - Febrero 2026",
+    title: "Frontend Developer",
+    company: "Inn Col Systems",
+    description:
+      "Colaboración en el desarrollo de un Punto de Venta llamado Kornu, utilizando tecnologías como React, JavaScript y Material UI. Adquisición de experiencia en el desarrollo de aplicaciones web y trabajo en equipo con profesionales talentosos.",
+    link: "https://www.kornu.mx/",
+  },
+]
+---
+
+<ol class="relative mt-16">
+  {
+    EXPERIENCE.map((experience) => (
+      <li class="">
+        <ExperienceItem {...experience} />
+      </li>
+    ))
+  }
+</ol>
